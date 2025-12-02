@@ -1,9 +1,5 @@
 {
   "hosting": {
-<<<<<<< HEAD
-    "site": "bloomheaven",
-=======
->>>>>>> 1549c54916634504b96cb5724b1dae09da7d6722
     "public": "build",
     "ignore": [
       "firebase.json",
